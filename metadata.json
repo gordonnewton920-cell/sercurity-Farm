@@ -1,0 +1,6 @@
+{
+  "name": "Haldane & Lind",
+  "description": "Spatial architecture and mass-timber engineering practice designing civic pavilions, adaptive-reuse cultural spaces, and residential sanctuaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
